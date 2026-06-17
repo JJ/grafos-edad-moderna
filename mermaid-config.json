@@ -1,0 +1,10 @@
+{
+  "flowchart": {
+    "nodeSpacing": 50,
+    "rankSpacing": 50,
+    "curve": "basis"
+  },
+  "themeVariables": {
+    "fontSize": "20px"
+  }
+}
