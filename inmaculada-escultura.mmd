@@ -1,0 +1,20 @@
+graph TD
+    Start((Inicio: Escultura de la Inmaculada)) --> Gaze{¿Hacia dónde mira?}
+    
+    Gaze -- Ojos bajos/Parecen cerrados --> Montanes[<b>Martínez Montañés</b><br/>'La Cieguecita': Imagen niña, ojos bajos para ser vista de rodillas, <br/>estilo apolíneo y sereno]
+    Gaze -- Mira directamente al espectador --> PMena[<b>Pedro de Mena</b><br/>Imagen más adulta que la de Cano, busca comunicación viva,<br/>rodilla ligeramente adelantada, realismo en los pliegues]
+    Gaze -- Mirada ensimismada o al cielo --> Shape{¿Qué forma tiene la silueta?}
+    
+    Shape -- Fusiforme / Huso / Almendrada --> GranadaSchool{¿Tratamiento del color y manto?}
+    Shape -- Piramidal / Base ancha / 'Acampanada' --> Castillian{¿Estilo de los pliegues?}
+    
+    GranadaSchool -- Bicromía blanca y azul / Sin estofados --> CanoMora{¿Dinamismo?}
+    
+    CanoMora -- Estática / Pequeño formato --> ACano[<b>Alonso Cano</b><br/>'Inmaculada del Facistol': Concentración espiritual,<br/>belleza neoplatónica, pliegues menudos y plásticos]
+    CanoMora -- Teatral / Manto separado del cuerpo --> JMora[<b>José de Mora</b><br/>Bicromía estricta, líneas diagonales fuertes,<br/>manto que no envuelve el cuerpo, muchos angelotes]
+    
+    Castillian -- Pliegues aristados / Aristas vivas --> GFernandez[<b>Gregorio Fernández</b><br/>'Inmaculada Castellana': Adulta, pelo suelto,<br/>tratamiento anatómico fuerte, pliegues cortantes]
+    Castillian -- Realismo prosaico / Mangas picudas --> AMena[<b>Alonso de Mena</b><br/>Modelo acampanado, pelo largo en bucles,<br/>realismo un tanto seco o ramplón]
+
+    classDef autor fill:#f9f,stroke:#333,stroke-width:2px;
+    class Montanes,PMena,ACano,JMora,GFernandez,AMena autor;
